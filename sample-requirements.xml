@@ -1,0 +1,69 @@
+<SoftwareRequirementsSpecification>
+    <DocumentInfo>
+        <Title>VitalSigns Monitor 3000 - Software Requirements</Title>
+        <Version>1.0</Version>
+    </DocumentInfo>
+    <Introduction>
+        <Purpose>This document outlines the software requirements for the VitalSigns Monitor 3000, a real-time patient monitoring system.</Purpose>
+    </Introduction>
+    <FunctionalRequirements>
+        <Title>Functional Requirements</Title>
+        <Content>This section details the functional behavior of the system.</Content>
+        <Requirement>
+            <ID>REQ-FUNC-001</ID>
+            <Description>The system SHALL display real-time patient vital signs, including Heart Rate, SpO2, and Blood Pressure.</Description>
+            <Keywords>
+                <Keyword>real-time</Keyword>
+                <Keyword>vital signs</Keyword>
+            </Keywords>
+            <Compliance>
+                <Reference>IEC 62304</Reference>
+            </Compliance>
+        </Requirement>
+        <Requirement>
+            <ID>REQ-FUNC-002</ID>
+            <Description>The system SHALL allow authenticated clinicians to set and adjust alarm thresholds for each vital sign.</Description>
+            <Keywords>
+                <Keyword>clinician</Keyword>
+                <Keyword>alarm thresholds</Keyword>
+            </Keywords>
+            <Compliance>
+                <Reference>HIPAA</Reference>
+            </Compliance>
+        </Requirement>
+        <Requirement>
+            <ID>REQ-FUNC-003</ID>
+            <Description>The system SHALL generate an audible and visual alarm when a vital sign exceeds its configured threshold.</Description>
+            <Keywords>
+                <Keyword>alarm</Keyword>
+                <Keyword>threshold</Keyword>
+            </Keywords>
+            <Compliance>
+                <Reference>IEC 60601-1-8</Reference>
+            </Compliance>
+        </Requirement>
+    </FunctionalRequirements>
+    <NonFunctionalRequirements>
+        <Title>Non-Functional Requirements</Title>
+        <Content>This section covers non-functional aspects like performance and security.</Content>
+        <Requirement>
+            <ID>REQ-NON-001</ID>
+            <Description>The system SHALL update the vital signs display at a rate of at least 1 Hz.</Description>
+            <Keywords>
+                <Keyword>performance</Keyword>
+                <Keyword>real-time</Keyword>
+            </Keywords>
+        </Requirement>
+        <Requirement>
+            <ID>REQ-NON-002</ID>
+            <Description>All patient data transmitted over the network SHALL be encrypted using TLS 1.2 or higher.</Description>
+            <Keywords>
+                <Keyword>security</Keyword>
+                <Keyword>encryption</Keyword>
+            </Keywords>
+            <Compliance>
+                <Reference>HIPAA</Reference>
+            </Compliance>
+        </Requirement>
+    </NonFunctionalRequirements>
+</SoftwareRequirementsSpecification>
